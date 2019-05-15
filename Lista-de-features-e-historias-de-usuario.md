@@ -1,1 +1,0 @@
-Lista de features e historias de usuario
